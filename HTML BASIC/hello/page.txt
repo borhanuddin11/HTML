@@ -1,0 +1,10 @@
+Use the style attribute for styling HTML elements
+Use background-color for background color
+Use color for text colors
+Use font-family for text fonts
+Use font-size for text sizes
+Use text-align for text alignment
+
+1. Inline CSS  tag er vitore lekha 
+2.Interline CSS head e protita tag e age theke lekhe dewa 
+3.ExterLine css alada CSS file baniye lekha 

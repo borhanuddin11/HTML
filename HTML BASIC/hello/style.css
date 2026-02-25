@@ -1,0 +1,31 @@
+h1{
+    color:green;
+    border:2px solid powderblue;
+    padding: 30px;
+    margin: 40px;
+}
+table
+{
+    margin: 20px;
+}
+table,tr,td,th{
+    border: 5px solid powderblue;
+    border-collapse: collapse;
+    color:black;
+    padding: 30px;
+    margin: 123px;
+    
+
+}
+ul{
+    margin:0 0 15px;
+    padding:0;
+    list-style: 0;
+    text-align:center;
+}
+ul li{
+    color:green;
+    display: inline-block;
+
+
+}
